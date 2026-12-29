@@ -18,20 +18,35 @@ Currently, I am a Data Scientist at **C6 Bank**, working on credit risk models f
 | --- | --- |
 | Modeling | Statistical inference, regression, classification, time series forecasting, survival analysis, Bayesian methods |
 | Python ecosystem | pandas, NumPy, SciPy, scikit-learn, statsmodels, TensorFlow/Keras |
-| Data and delivery | SQL, BigQuery, PySpark, FastAPI, Docker, MLflow, Looker Studio |
+| Data and delivery | SQL, BigQuery, FastAPI, Docker, MLflow, Looker Studio |
 | LLM systems | RAG, Qdrant, LangChain, LangGraph |
+
+Currently learning: PySpark and distributed data processing.
 
 ## Projects
 
-I am adding documented projects here as they become ready to share. Each repository will include the problem, data provenance, validation strategy, reproducible setup, and limitations. You can explore my [repositories](https://github.com/aCosmicDebugger?tab=repositories) in the meantime.
+### Featured projects
+
+- **[Agent Lab](https://github.com/teju-labs/agent-lab)** — Experimental hybrid LLM orchestration with Codex, MCP and local Ollama models; includes resource checks, execution telemetry, offline tests and model evaluation. Active development.
+- **[Scientific computing and statistical modeling](https://github.com/aCosmicDebugger/medium_texts)** — Companion notebooks for articles on linear regression, classification of astronomical objects, Bayesian inference and numerical sampling.
+- **[querySDSS](https://github.com/aCosmicDebugger/querySDSS)** — Python utility for retrieving astronomical data from SDSS DR18.
+
+### Work in progress
+
+- **[Cosmic Credit Platform](https://github.com/aCosmicDebugger/cosmic-credit-platform)** — Explainable mortgage credit-risk modeling, chronological validation and model monitoring.
+- **[Cosmic Downscaler](https://github.com/aCosmicDebugger/cosmic-downscaler)** — Regional atmospheric downscaling from GFS to a BRAMS reference grid.
+- **[Forecast Forge](https://github.com/aCosmicDebugger/forecast-forge)** — Multivariate regional weather forecasting, designed to consume versioned outputs from Cosmic Downscaler.
+- **[Tinder Match Engine](https://github.com/aCosmicDebugger/tinder-match-engine)** — Experimental visual preference learning and ranking with image embeddings and explicit feedback.
+
+These four projects are at the foundations and architecture stage; predictive performance is not yet claimed.
 
 ## Research
 
 My PhD research used observational data to test fundamental physics. Selected peer-reviewed publications:
 
-- [Galaxy clusters, cosmic chronometers and the Einstein equivalence principle](https://doi.org/10.1088/1475-7516/2021/10/084) — *JCAP*, 2021.
-- [A search for the variation of speed of light using galaxy cluster gas mass fraction measurements](https://doi.org/10.1088/1475-7516/2021/11/034) — *JCAP*, 2021.
-- [Cosmological bounds on a possible electron-to-proton mass ratio variation and constraints in the lepton specific 2HDM](https://doi.org/10.1016/j.astropartphys.2025.103090) — *Astroparticle Physics*, 2025.
+- [Galaxy clusters, cosmic chronometers and the Einstein equivalence principle](https://doi.org/10.1088/1475-7516/2021/10/084) — *JCAP*, 2021. · [Code](https://github.com/aCosmicDebugger/Galaxy-Clusters-Cosmic-Chronometers-EEP)
+- [A search for the variation of speed of light using galaxy cluster gas mass fraction measurements](https://doi.org/10.1088/1475-7516/2021/11/034) — *JCAP*, 2021. · [Code](https://github.com/aCosmicDebugger/A-Search-for-the-Variation-of-Speed-of-Light-Using-Galaxy-Clusters-GMF)
+- [Cosmological bounds on a possible electron-to-proton mass ratio variation and constraints in the lepton specific 2HDM](https://doi.org/10.1016/j.astropartphys.2025.103090) — *Astroparticle Physics*, 2025. · [Code](https://github.com/aCosmicDebugger/2HDM)
 
 ## Connect
 
