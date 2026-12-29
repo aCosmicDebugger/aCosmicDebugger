@@ -1,6 +1,6 @@
 # Isaac Ramalho
 
-**Data Scientist | Credit Risk · Statistical Modeling · Applied Machine Learning**
+**Data Scientist | Credit Risk · Statistical Modeling · Applied Machine Learning** | Applied AI & LLM Engineering |  Building @teju-labs
 
 I have a PhD in Physics and work on predictive models where data quality, uncertainty, and business decisions matter. My background spans observational cosmology, credit risk, time series forecasting, and production ML systems. I enjoy taking a problem from its statistical formulation through validation, deployment, and monitoring.
 
